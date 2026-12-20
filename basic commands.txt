@@ -1,0 +1,21 @@
+git -- version shows the version of git that is installed.
+
+git init tells it to track the given folder and keep records.
+
+git status tells the current status.
+
+git config --global user.name "Bond"
+
+git config --global user.email " ajd"
+
+git add
+
+git commit
+
+git commit -m "Initial website ready:"
+
+git log shows commit message and all the information
+
+git log --oneline 
+
+git add . add all files to staging area
